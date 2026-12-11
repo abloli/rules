@@ -1,14 +1,14 @@
 # NAME: Google
 # AUTHOR: blackmatrix7 + yfamily (merged, errors removed)
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-11-20
+# UPDATED: 2026-12-05
 # DOMAIN: 239
 # DOMAIN-KEYWORD: 6
-# DOMAIN-SUFFIX: 890
+# DOMAIN-SUFFIX: 891
 # IP-CIDR: 4
 # IP-CIDR6: 1
 # USER-AGENT: 3
-# TOTAL: 1143
+# TOTAL: 1144
 DOMAIN,2mdn-cn.net
 DOMAIN,2mdn.net
 DOMAIN,admob-cn.com
@@ -522,6 +522,7 @@ DOMAIN-SUFFIX,geller-pa.googleapis.com
 DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,gemini.gstatic.com
+DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,gerritcodereview.com
